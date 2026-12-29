@@ -15,7 +15,8 @@ Automacao em Python com Selenium para criar chamados no GLPI a partir de uma pla
 ```powershell
 py -m venv .venv
 .venv\Scripts\Activate.ps1
-python -m pip install pandas selenium openpyxl
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 ```
 
 ## Configuracao
