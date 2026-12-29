@@ -54,7 +54,7 @@ A planilha configurada em `GLPI_EXCEL_FILE` deve conter estas colunas:
 ## Execucao
 
 ```powershell
-python glpi_bot_gpt.py
+python glpi_bot.py
 ```
 
 O programa abre o Chrome, realiza o login no GLPI e processa uma linha da planilha por chamado.
